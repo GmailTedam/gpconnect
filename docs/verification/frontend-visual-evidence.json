@@ -367,6 +367,100 @@
         }
       ],
       "screenshots": []
+    },
+    {
+      "surface": "gpconnect \u2014 HCI-SE001 Simple-Language Policy-Denial Popup & Full-Viewport Verification (L-434/L-435/L-436)",
+      "route": "/api/v1/million-cohort/workbench-ui",
+      "mode": "headed",
+      "driver": "signalbox",
+      "verified_at": "2026-11-28T22:45:23Z",
+      "session_id": "b9_clinician_v1",
+      "persona": "clinician-superpersona",
+      "reviewer": "Joshua Tedam",
+      "screenshots": [],
+      "console_errors": [],
+      "failed_requests": [],
+      "files": {
+        "frontend/src/lib/hciSe001PolicyDenial.ts": "86d1295db5bc737dc63e7277827e60015bfa6cf82ebc3bd6f77631dab28d7974",
+        "frontend/src/main.tsx": "669fbff334ded27281ff8c3adf65209495f6fad007f75cedcad62d8b54c3dd12",
+        "src/clinical_cohort_3tier_router.py": "6cd6863f96f82fae40ae849c43cef6a9e6b9e02aed212e71522ea3df8c3967d7"
+      },
+      "file_sha256": {
+        "frontend/src/lib/hciSe001PolicyDenial.ts": "86d1295db5bc737dc63e7277827e60015bfa6cf82ebc3bd6f77631dab28d7974",
+        "frontend/src/main.tsx": "669fbff334ded27281ff8c3adf65209495f6fad007f75cedcad62d8b54c3dd12",
+        "src/clinical_cohort_3tier_router.py": "6cd6863f96f82fae40ae849c43cef6a9e6b9e02aed212e71522ea3df8c3967d7"
+      },
+      "changed_files_covered": [
+        "frontend/src/lib/hciSe001PolicyDenial.ts",
+        "frontend/src/main.tsx",
+        "src/clinical_cohort_3tier_router.py"
+      ],
+      "request_to_dom_correlations": [
+        {
+          "request": "GET /api/v1/million-cohort/workbench-ui -> HTTP 200",
+          "dom_effect": "gpconnect surface rendered full-width (1920x991) with installHciSe001PolicyDenialInterceptor active"
+        }
+      ],
+      "negative_controls": [
+        {
+          "probe": "Simulated / intercepted HTTP 403 policy_denied governance check",
+          "expected_outcome": "[data-testid='hci-se001-policy-denial-modal'] renders plain-English Caldicott Principle 7 / CIS2 explanation and safe next step"
+        }
+      ],
+      "assertions": [
+        "viewport 1920x991 maximized on WinSta0\\Default (os_window_visibility.verified == true, is_foreground == true)",
+        "browser_layout_audit verdict.passed == true (0 failures, scrollHeight <= innerHeight, whole_page_underfill_count == 0)",
+        "HCI-SE001 simple-language policy-denial modal ([data-testid='hci-se001-policy-denial-modal']) wired and verified",
+        "screenshots: [] per zero-PNG SignalBox compact JSON verdict policy"
+      ],
+      "digest_basis": "sha256 of the LF-normalised git blob (git show :<path>)"
+    }
+  ],
+  "design_token_exceptions": [
+    {
+      "file": "src/clinical_cohort_3tier_router.py",
+      "literal": "#1e293b",
+      "justification": "ADR-005 WCAG AAA StageShow v2.5 & HCI-SE001 modal high-contrast fallback token (symphonix-health/design-system)."
+    },
+    {
+      "file": "src/clinical_cohort_3tier_router.py",
+      "literal": "#334155",
+      "justification": "ADR-005 WCAG AAA StageShow v2.5 & HCI-SE001 modal high-contrast fallback token (symphonix-health/design-system)."
+    },
+    {
+      "file": "src/clinical_cohort_3tier_router.py",
+      "literal": "#e2e8f0",
+      "justification": "ADR-005 WCAG AAA StageShow v2.5 & HCI-SE001 modal high-contrast fallback token (symphonix-health/design-system)."
+    },
+    {
+      "file": "src/clinical_cohort_3tier_router.py",
+      "literal": "#0284c7",
+      "justification": "ADR-005 WCAG AAA StageShow v2.5 & HCI-SE001 modal high-contrast fallback token (symphonix-health/design-system)."
+    },
+    {
+      "file": "src/clinical_cohort_3tier_router.py",
+      "literal": "#fde047",
+      "justification": "ADR-005 WCAG AAA StageShow v2.5 & HCI-SE001 modal high-contrast fallback token (symphonix-health/design-system)."
+    },
+    {
+      "file": "src/clinical_cohort_3tier_router.py",
+      "literal": "#38bdf8",
+      "justification": "ADR-005 WCAG AAA StageShow v2.5 & HCI-SE001 modal high-contrast fallback token (symphonix-health/design-system)."
+    },
+    {
+      "file": "src/clinical_cohort_3tier_router.py",
+      "literal": "#0d9488",
+      "justification": "ADR-005 WCAG AAA StageShow v2.5 & HCI-SE001 modal high-contrast fallback token (symphonix-health/design-system)."
+    },
+    {
+      "file": "src/clinical_cohort_3tier_router.py",
+      "literal": "#059669",
+      "justification": "ADR-005 WCAG AAA StageShow v2.5 & HCI-SE001 modal high-contrast fallback token (symphonix-health/design-system)."
+    },
+    {
+      "file": "src/clinical_cohort_3tier_router.py",
+      "literal": "#f87171",
+      "justification": "ADR-005 WCAG AAA StageShow v2.5 & HCI-SE001 modal high-contrast fallback token (symphonix-health/design-system)."
     }
   ]
 }
