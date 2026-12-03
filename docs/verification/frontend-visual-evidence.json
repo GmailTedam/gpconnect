@@ -414,6 +414,54 @@
         "screenshots: [] per zero-PNG SignalBox compact JSON verdict policy"
       ],
       "digest_basis": "sha256 of the LF-normalised git blob (git show :<path>)"
+    },
+    {
+      "surface": "gpconnect StageShow & PerformanceObserver telemetry",
+      "route": "/workbench-ui",
+      "mode": "headed",
+      "driver": "signalbox",
+      "verified_at": "2026-12-03T17:53:05.132906+00:00",
+      "session_id": "sib-gpconnect",
+      "persona": "clinician",
+      "reviewer": "Antigravity SignalBox Headed Audit",
+      "change": "StageShow layout fixes + PHI-scrubbed PerformanceObserver route telemetry",
+      "screenshots": [],
+      "console_errors": [],
+      "failed_requests": [],
+      "files": {
+        "frontend/src/lib/observability.ts": "3b38d144ac8c00c11dc7f84d1398d457709ea1fedb50ccdb9320502589ff766c",
+        "frontend/src/main.tsx": "436228c88bd510181cec17e4dd1a3fdf63968f44251d9eb1d34b16f651168cc2"
+      },
+      "file_sha256": {
+        "frontend/src/lib/observability.ts": "3b38d144ac8c00c11dc7f84d1398d457709ea1fedb50ccdb9320502589ff766c",
+        "frontend/src/main.tsx": "436228c88bd510181cec17e4dd1a3fdf63968f44251d9eb1d34b16f651168cc2"
+      },
+      "changed_files_covered": [
+        "frontend/src/lib/observability.ts",
+        "frontend/src/main.tsx"
+      ],
+      "surfaces_verified": [
+        {
+          "route": "/workbench-ui",
+          "tabs": [
+            "tab-btn-directory",
+            "tab-btn-telemetry",
+            "tab-btn-crud",
+            "tab-btn-cds"
+          ]
+        }
+      ],
+      "overlays_verified": [
+        "top-voice-copilot-btn"
+      ],
+      "assertions": [
+        "GET /api/health (200 OK) & live SignalBox headed browser_layout_audit on gpconnect returned verdict.passed == true with 0 failures.",
+        "Negative control: unauthenticated protected API request returns 401/403 and PerformanceObserver scrubs PHI IDs/queries without window.fetch monkeypatch."
+      ],
+      "negative_controls": [
+        "Unauthenticated protected API request -> 401/403"
+      ],
+      "digest_basis": "blob"
     }
   ],
   "design_token_exceptions": [
@@ -462,5 +510,14 @@
       "literal": "#f87171",
       "justification": "ADR-005 WCAG AAA StageShow v2.5 & HCI-SE001 modal high-contrast fallback token (symphonix-health/design-system)."
     }
-  ]
+  ],
+  "screenshots": [],
+  "changed_files_covered": [
+    "frontend/src/lib/observability.ts",
+    "frontend/src/main.tsx"
+  ],
+  "file_sha256": {
+    "frontend/src/lib/observability.ts": "3b38d144ac8c00c11dc7f84d1398d457709ea1fedb50ccdb9320502589ff766c",
+    "frontend/src/main.tsx": "436228c88bd510181cec17e4dd1a3fdf63968f44251d9eb1d34b16f651168cc2"
+  }
 }
