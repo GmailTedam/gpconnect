@@ -1,0 +1,36 @@
+{
+  "schema": "symphonix.training_agent_repo_manifest.v1",
+  "repo_name": "gpconnect",
+  "role": "clinical_or_operational_sibling",
+  "surface_type": "workbench_ui",
+  "ui_roots": [
+    "frontend/src/",
+    "src/app.py"
+  ],
+  "curriculum_group": "clinicians",
+  "actor_persona": "doctor",
+  "superpersona_id": "clinician-superpersona",
+  "gharra_skills": [
+    "workflow-coaching",
+    "evidence-retrieval",
+    "human-escalation",
+    "friction-triage",
+    "rehearsal-assessment",
+    "mastery-recall"
+  ],
+  "training_entrypoint": "frontend/src/ -> Help with this task / Training Hub",
+  "zero_phi_telemetry": true,
+  "high_acuity_suppression": true,
+  "static_outage_fallback": true,
+  "sop": {
+    "sop_id": "SOP-TA-GPCONNECT",
+    "sop_version": "2026.12",
+    "review_date": "2027-06-01",
+    "escalation_target": "clinician-superpersona",
+    "steps": [
+      "Perform 2-point synthetic identity verification before opening clinical views.",
+      "Document encounter or pathway action in isolated rehearsal mode (zero outbound messaging).",
+      "Complete unaided assessment variant with hints suppressed."
+    ]
+  }
+}
